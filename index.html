@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김민재_20213110_5.js 포트폴리오</title>
+    <style>
+        /* 예쁜 디자인을 위한 스타일 설정 */
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 { color: #333; margin-bottom: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        .section-title {
+            text-align: left;
+            font-size: 1.2rem;
+            color: #555;
+            margin-top: 30px;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 150px;
+            transition: transform 0.2s;
+        }
+        .card:hover { transform: translateY(-5px); }
+        .card h2 { margin: 0; font-size: 1.5rem; color: #E91E63; }
+        .card p { color: #666; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎨 김민재_20213110_p5.js 과제 모음</h1>
+
+        <div class="section-title">1그룹 (과제 1 & 4)</div>
+        <div class="grid">
+            <a href="hw1/index.html" class="card">
+                <h2>과제 1</h2>
+                <p>클릭하여 감상하기</p>
+            </a>
+            <a href="hw4/index.html" class="card">
+                <h2>과제 4</h2>
+                <p>클릭하여 감상하기</p>
+            </a>
+        </div>
+
+        <div class="section-title">2그룹 (과제 2 & 3)</div>
+        <div class="grid">
+            <a href="hw2/index.html" class="card">
+                <h2>과제 2</h2>
+                <p>클릭하여 감상하기</p>
+            </a>
+            <a href="hw3/index.html" class="card">
+                <h2>과제 3</h2>
+                <p>클릭하여 감상하기</p>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
